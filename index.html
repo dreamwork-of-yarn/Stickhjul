@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stickhjul</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🧶 Stickhjul</h1>
+
+    <div id="garland" class="garland" aria-hidden="true"></div>
+
+    <canvas id="wheel" width="600" height="600"></canvas>
+
+    <button id="spinButton" onclick="spinWheel()">
+        🎡 Snurra
+    </button>
+
+    <h2 id="result"></h2>
+
+    <div class="inputArea">
+
+        <input
+            type="text"
+            id="projectInput"
+            placeholder="Skriv projektnamn">
+
+        <button onclick="addProject()">
+            Lägg till projekt
+        </button>
+
+    </div>
+
+    <h2>Mina projekt</h2>
+
+    <ul id="projectList"></ul>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
