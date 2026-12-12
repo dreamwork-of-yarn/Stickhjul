@@ -30,6 +30,8 @@ h1 {
 canvas {
     display: block;
     margin: 0 auto;
+    width: min(100%, 600px);
+    height: auto;
 }
 
 #spinButton {
@@ -99,4 +101,46 @@ button {
     background: none;
 
     cursor: pointer;
+}
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 16px 12px 24px;
+    }
+
+    h1 {
+        font-size: clamp(24px, 7vw, 32px);
+    }
+
+    .garland {
+        height: clamp(120px, 30vw, 180px);
+    }
+
+    #spinButton {
+        margin-top: 0;
+    }
+
+    #result {
+        min-height: 1.2em;
+        margin: 12px 0;
+    }
+
+    .inputArea {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+        margin-bottom: 20px;
+    }
+
+    input {
+        box-sizing: border-box;
+        width: min(280px, 100%);
+        max-width: 100%;
+    }
+
+    #projectList {
+        gap: 8px 12px;
+    }
 }
